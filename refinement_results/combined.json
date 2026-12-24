@@ -1,0 +1,11 @@
+{
+  "variant": "combined",
+  "validation_ppl": 5.1006818214964955,
+  "test_ppl": 5.048918170028974,
+  "parameters": 4859872,
+  "best_step": 5000,
+  "train_steps": 5000,
+  "wall_seconds": 58.336296499939635,
+  "dataset_fingerprint": "c137e4a40311743d9f4813a08385b058e69c74db0b19ac0375d91c94aefca534",
+  "source": "runs\\refine_combined"
+}
